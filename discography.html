@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Open+Sans:wght@300..800&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+<title>Discography</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    list-style:none;
+}
+
+/* BACKGROUND IMAGE */
+#background-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    filter: brightness(70%) blur(10px);
+    transform: scale(1.05);
+
+    z-index:-3;
+}
+
+/* DARK OVERLAY */
+.bg-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+    z-index:-2;
+}
+
+/* NAV */
+.nav{
+    display:inline-flex;
+}
+
+.nav-logo{
+    margin-left:20em;
+}
+
+.nav-menu{
+    display:inline-flex;
+    margin-top:3.4em;
+}
+
+.nav-menu li a{
+    color:white;
+    padding-left:1em;
+    font-family:"Roboto", sans-serif;
+    font-weight:bold;
+}
+
+/* HEADER */
+.header{
+    color:white;
+    font-size:2em;
+    font-weight:bold;
+    font-family:"Open Sans", sans-serif;
+    margin-left:18em;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:35px;
+    padding:60px;
+    justify-items:center;
+    align-items:center;
+}
+
+/* CARD */
+.card{
+    position:relative;
+    width:300px;
+    height:300px;
+    overflow:hidden;
+    border-radius:15px;
+    cursor:pointer;
+
+    transition:0.35s ease;
+    z-index:1;
+}
+
+.card:hover{
+    transform:scale(1.12) translateY(-6px);
+    z-index:10;
+}
+
+/* IMAGE + VIDEO */
+.card img,
+.card video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    top:0;
+    left:0;
+}
+
+/* VIDEO FADE (CINEMATIC) */
+.card video{
+    opacity:0;
+    transition:opacity 0.6s ease;
+    pointer-events:none;
+}
+
+/* HOVER SWITCH */
+.card:hover video{
+    opacity:1;
+}
+
+.card:hover img{
+    opacity:0;
+    transition:opacity 0.6s ease;
+}
+
+/* TITLE */
+.title{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+
+    color:black;
+    font-family:"Open Sans", sans-serif;
+    font-size:18px;
+    font-weight:600;
+
+    transition:0.3s ease;
+}
+
+/* HIDE TITLE ON HOVER */
+.card:hover .title{
+    opacity:0;
+}
+
+/* FOOTER */
+.footer{
+    display:inline-flex;
+    margin-top:5em;
+}
+
+.social-icon{        
+    margin-left:1.8em;
+}
+
+.copyright{
+    margin-left:35em;
+    margin-top:1em;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg-overlay"></div>
+<img id="background-video" src="BACKGROUND/ive-bang-bang-spoilers-concept-photo-4k-wallpaper-uhdpaper.com-406@5@m.jpg">
+
+<!-- NAV -->
+<div class="nav">
+    <div class="nav-logo">
+        <img src="LOGO/ive-logo-white.png" height="130em">
+    </div>
+
+    <div class="nav-menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="profiles.html">PROFILES</a></li>
+        <li><a href="discography.html">DISCOGRAPHY</a></li>
+        <li><a href="">GALLERY</a></li>
+        <li><a href="">ABOUT</a></li>
+    </div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <p>DISCOGRAPHY</p>
+</div>
+
+<!-- GRID -->
+<div class="grid">
+
+<!-- 1 -->
+<a href="luciddream.html"><div class="card">
+<img src="ALBUMS/lucid dream.jpeg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'LUCID DREAM' Teaser 1.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 2 -->
+<a href="revive.html"><div class="card">
+<img src="ALBUMS/revive.jpg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'BLACKHOLE' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 3 -->
+<a href="bangbang.html"><div class="card">
+<img src="ALBUMS/bang bang.jpg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'BANG BANG' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 4 -->
+<a href="secret.html"><div class="card">
+<img src="ALBUMS/ive secret.jpeg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 ‘XOXZ’ TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 5 -->
+<a href="be-alright.html"><div class="card">
+<img src="ALBUMS/be alright.jpg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'Be Alright' Teaser.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 6 -->
+<a href="empathy.html"><div class="card">
+<img src="ALBUMS/empathy.jpg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'ATTITUDE' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 7 -->
+<a href=""><div class="card">
+<img src="ALBUMS/rebel heart.jpg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'REBEL HEART' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 8 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/supernova.jpg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/[Teaser] IVE, David Guetta, BE@RBRICK 'Supernova Love'.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 9 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/summer-fiesta.jpg">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'SUMMER FESTA' MV Teaser.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 10 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/switch.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 '해야 (HEYA)' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 11 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/switch.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'Accendio' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 12 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/all-night.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'All Night (Feat. Saweetie)' Teaser.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 13 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/mine.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'Baddie' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 14 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/off-record.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'Off The Record' TEASER.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 15 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/either-way.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/Either Way Teaser JANGWONYOUNG.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 16 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/i-want.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'I WANT' Teaser.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 17 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/wave.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'WAVE' Teaser 1.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 18 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/Ive-IVE.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'I AM' Teaser.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 19 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/kitsch.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'Kitsch' Teaser.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+<!-- 20 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/after-like.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'After LIKE' Teaser.mp4">
+</video>
+<div class="title">  </div>
+</div></a>
+
+<!-- 21 -->
+<a href="#"><div class="card">
+<img src="ALBUMS/eleven.avif">
+<video muted loop playsinline preload="auto">
+<source src="TEASER/IVE 아이브 'ELEVEN' Teaser.mp4">
+</video>
+<div class="title"> </div>
+</div></a>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <div class="social-icon">
+        <img src="SOCIAL-ICON/sns_instagram.png" height="50em">
+        <img src="SOCIAL-ICON/sns_facebook.png" height="50em">
+        <img src="SOCIAL-ICON/sns_youtube.png" height="50em">
+        <img src="SOCIAL-ICON/sns_twitter.png" height="50em">
+    </div>
+
+    <div class="copyright">
+        <p>Copyright © Starship Entertainment (Sample Site). All rights reserved.</p>
+    </div>
+</div>
+
+<script>
+document.querySelectorAll(".card").forEach(card => {
+    const video = card.querySelector("video");
+
+    card.addEventListener("mouseenter", async () => {
+        try {
+            video.currentTime = 0;
+            await video.play();
+        } catch (e) {}
+    });
+
+    card.addEventListener("mouseleave", () => {
+        video.pause();
+        video.currentTime = 0;
+    });
+});
+</script>
+
+</body>
+</html>

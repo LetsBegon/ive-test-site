@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Open+Sans:wght@300..800&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+<title>Profiles</title>
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    list-style:none;
+}
+
+
+#background-video{
+    filter: brightness(60%);
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+}
+
+
+.nav{
+    display:inline-flex;
+}
+
+.nav-logo{
+    margin-left:20em;
+}
+
+.nav-menu{
+    display:inline-flex;
+    margin-top:3.4em;
+}
+
+.nav-menu li a{
+    color:white;
+    padding-left:1em;
+    font-family:"Roboto", sans-serif;
+    font-weight:bold;
+    font-size:1em;
+}
+
+
+.header{
+    color:white;
+    font-size:2em;
+    font-weight:bold;
+    font-family:"Open Sans", sans-serif;
+    margin-left:18em;
+}
+
+
+.wonyoung{
+    width:100%;
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+    padding:60px;
+    justify-items:center;
+}
+
+
+.image{
+    width:300px;
+    height:420px;
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+    cursor:pointer;
+}
+
+
+.image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    top:0;
+    left:0;
+    transition:0.4s ease;
+}
+
+
+.img2{
+    opacity:0;
+}
+
+
+.image:hover .img1{
+    opacity:0;
+}
+
+.image:hover .img2{
+    opacity:1;
+}
+
+/* ZOOM */
+.image:hover img{
+    transform:scale(1.05);
+}
+
+
+
+.info{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:0;
+    left:0;
+
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(6px);
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;  
+    align-items:flex-start; 
+
+    padding:15px;
+
+    color:white;
+    font-size:15px;
+    font-family: "Montserrat", sans-serif;
+    line-height:1.4;
+
+    opacity:0;
+    transition:0.4s ease;
+
+    overflow:hidden;
+}
+
+/* hover */
+.image:hover .info{
+    opacity:1;
+}
+
+
+.info p{
+    margin:2px 0;
+}
+
+/* FOOTER */
+.footer{
+    display:inline-flex;
+    margin-top:5em;
+}
+
+.social-icon{        
+    margin-left:1.8em;
+}
+
+.copyright{
+    margin-left:35em;
+    margin-top:1em;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV (UNCHANGED) -->
+<div class="nav">
+    <div class="nav-logo">
+        <img src="LOGO/ive-logo-white.png" height="130em">
+    </div>
+
+    <div class="nav-menu">
+        <li><a href="">HOME</a></li>
+        <li><a href="">PROFILES</a></li>
+        <li><a href="">DISCOGRAPHY</a></li>
+        <li><a href="">GALLERY</a></li>
+        <li><a href="">ABOUT</a></li>
+    </div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <p>PROFILES</p>
+</div>
+
+
+<div class="wonyoung">
+
+    <div class="image">
+        <img class="img1" src="profiles/wonyoung.jpg">
+        <img class="img2" src="profiles/wonyoung-hover.jpg">
+        <div class="info">
+             <p>Stage / Birth Name: Jang Won-young (장원영) <br>
+        English Name: Vicky Jang <br>
+        Position(s): Vocalist, Dancer, Visual <br>
+        Birthday: August 31, 2004 <br>
+        Zodiac Sign: Virgo <br>
+        Chinese Zodiac Sign: Monkey <br>
+        Height: 173 cm (5’8″) <br>
+        Weight: N/A <br>
+        Blood Type: O <br>
+        MBTI Type: ENTJ <br>
+        Nationality: Korean <br>
+        Representative Color: Red <br>
+        Representative Emoji: 🐰 (Bunny) <br>
+        Instagram: @for_everyoung10</p>
+        </div>
+    </div>
+
+    <div class="image">
+        <img class="img1" src="profiles/yunjin.jpg">
+        <img class="img2" src="profiles/yujin-hover.jpg">
+        <div class="info">
+            <p>Stage / Birth Name: An Yu-jin (안유진) <br>
+            English Name: Eugene An <br>
+            Position(s): Leader, Main Dancer, Vocalist <br>
+            Birthday: September 1, 2003 <br>
+            Zodiac Sign: Virgo <br>
+            Chinese Zodiac Sign: Goat <br>
+            Height: 173 cm (5’8″) <br>
+            Weight: 48 kg (105 lbs) <br>
+            Blood Type: A <br>
+            MBTI Type: ISTP <br>
+            Nationality: Korean <br>
+            Representative Color: Magenta <br>
+            Representative Emoji: 🐶 (Dog) <br>
+            Instagram: @_yujin_an</p>
+        </div>
+    </div>
+
+    <div class="image">
+        <img class="img1" src="profiles/liz.jpg">
+        <img class="img2" src="profiles/liz-hover.jpg">
+        <div class="info">
+             <p>Stage Name: Liz (리즈) <br>
+        Birth Name: Kim Ji-won (김지원) <br>
+        English Name: Elizabeth Kim <br>
+        Position(s): Main Vocalist <br>
+        Birthday: November 21, 2004 <br>
+        Zodiac Sign: Scorpio <br>
+        Chinese Zodiac Sign: Monkey <br>
+        Height: 171~2 cm (5’8″) <br>
+        Weight: N/A <br>
+        Blood Type: AB <br>
+        MBTI Type: INFP <br>
+        Nationality: Korean <br>
+        Representative Color: Cyan <br>
+        Representative Emoji: 🐈‍⬛ <br>
+        Instagram: @liz.yeyo</p>
+        </div>
+    </div>
+
+    <div class="image">
+        <img class="img1" src="profiles/rei.jpg">
+        <img class="img2" src="profiles/rei-hover.jpg">
+        <div class="info">
+             <p>Stage Name: Rei (레이) <br>
+        Birth Name: Naoi Rei <br>
+        Position(s): Rapper <br>
+        Birthday: February 3, 2004 <br>
+        Zodiac Sign: Aquarius <br>
+        Chinese Zodiac Sign: Monkey <br>
+        Height: 170 cm <br>
+        Blood Type: A <br>
+        MBTI Type: INFJ <br>
+        Nationality: Japanese <br>
+        Representative Emoji: 🦋 <br>
+        Instagram: @reinyourheart</p>
+        </div>
+    </div>
+
+    <div class="image">
+        <img class="img1" src="profiles/gaeul.jpg">
+        <img class="img2" src="profiles/gaeul-hover.jpg">
+        <div class="info">
+            <p>Stage Name: Gaeul (가을) <br>
+        Birth Name: Kim Ga-eul <br>
+        Position(s): Dancer, Rapper <br>
+        Birthday: September 24, 2002 <br>
+        Zodiac Sign: Libra <br>
+        Chinese Zodiac Sign: Horse <br>
+        Height: 164 cm <br>
+        Blood Type: B <br>
+        MBTI Type: ISTJ <br>
+        Nationality: Korean <br>
+        Emoji: 🐿 <br>
+        Instagram: @fallingin__fall</p>
+        </div>
+    </div>
+
+    <div class="image">
+        <img class="img1" src="profiles/leeseo.jpg">
+        <img class="img2" src="profiles/leeseo-hover.jpg">
+        <div class="info">
+            <p>Stage Name: Leeseo (이서) <br>
+        Birth Name: Lee Hyun-seo <br>
+        Position(s): Maknae <br>
+        Birthday: February 21, 2007 <br>
+        Zodiac Sign: Pisces <br>
+        Chinese Zodiac Sign: Pig <br>
+        Height: 165 cm <br>
+        Blood Type: O <br>
+        MBTI Type: ENFP <br>
+        Nationality: Korean <br>
+        Emoji: 🐯 <br>
+        Instagram: @eeseooes</p>
+        </div>
+    </div>
+
+</div>
+
+\
+<div class="footer">
+
+    <div class="social-icon">
+        <img src="SOCIAL-ICON/sns_instagram.png" height="50em">
+        <img src="SOCIAL-ICON/sns_facebook.png" height="50em">
+        <img src="SOCIAL-ICON/sns_youtube.png" height="50em">
+        <img src="SOCIAL-ICON/sns_twitter.png" height="50em">
+    </div>
+
+    <div class="copyright">
+        <p>Copyright © Starship Entertainment (Sample Site). All rights reserved.</p>
+    </div>
+
+</div>
+
+<!-- BACKGROUND (UNCHANGED) -->
+<img id="background-video" src="BACKGROUND/ive-bang-bang-spoilers-concept-photo-4k-wallpaper-uhdpaper.com-406@5@m.jpg">
+
+</body>
+</html>

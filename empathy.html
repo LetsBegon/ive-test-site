@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Open+Sans:wght@300..800&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+<title>Profiles</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    list-style:none;
+}
+
+/* BACKGROUND */
+#background-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    filter: brightness(70%) blur(10px);
+    transform:scale(1.05);
+    z-index:-3;
+}
+
+/* OVERLAY */
+.bg-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+    z-index:-2;
+}
+
+/* NAV */
+.nav{
+    display:inline-flex;
+}
+
+.nav-logo{
+    margin-left:20em;
+}
+
+.nav-menu{
+    display:inline-flex;
+    margin-top:3.4em;
+}
+
+.nav-menu li a{
+    color:white;
+    padding-left:1em;
+    font-family:"Roboto", sans-serif;
+    font-weight:bold;
+    font-size:1em;
+}
+
+/* HEADER */
+.header{
+    color:white;
+    font-size:2em;
+    font-weight:bold;
+    font-family:"Open Sans", sans-serif;
+    text-align:center;
+}
+
+/* TEASER */
+.teaser-contents{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:150px;
+    margin-top:5em;
+    margin-bottom:8em;
+}
+
+.teaser-contents video{
+    border-radius:20px;
+}
+
+.teaser-details{
+    text-align:center;
+}
+
+.title{
+    color:white;
+    font-family:"Montserrat", sans-serif;
+    font-weight:bold;
+    font-size:30px;
+}
+
+.date{
+    color:white;
+    font-size:15px;
+    margin-bottom:20px;
+    font-family:"Montserrat", sans-serif;
+}
+
+.teaser-details h6{
+    color:white;
+    font-size:15px;
+    font-weight:normal;
+    font-family:"Montserrat", sans-serif;
+}
+
+/* ========================= */
+/* SIDE BY SIDE SECTION */
+/* ========================= */
+
+.extra-section{
+    width:85%;
+    margin:6em auto;
+
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+}
+
+/* LEFT VIDEO */
+.video-box{
+    flex:1;
+}
+
+.video-box video{
+    width:100%;
+    border-radius:15px;
+}
+
+.video-title{
+    color:white;
+    text-align:center;
+    font-size:1.5em;
+    margin-top:10px;
+    font-family:"Montserrat", sans-serif;
+}
+
+/* RIGHT MUSIC LIST */
+.music-list{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+/* MUSIC BOX */
+.music-box{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    background:#181820;
+    padding:12px 15px;
+    border-radius:12px;
+}
+
+/* COVER */
+.music-box img{
+    width:55px;
+    height:55px;
+    border-radius:8px;
+    object-fit:cover;
+}
+
+/* TEXT */
+.music-title{
+    color:white;
+    font-weight:600;
+    font-family:"Montserrat", sans-serif;
+}
+
+/* RIGHT SIDE */
+.music-info{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/* BUTTON */
+.play-btn{
+    width:38px;
+    height:38px;
+    border:none;
+    border-radius:50%;
+    background:#1db954;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* FOOTER */
+.footer{
+    display:inline-flex;
+    margin-top:5em;
+}
+
+.social-icon{        
+    margin-left:1.8em;
+}
+
+.copyright{
+    margin-left:35em;
+    margin-top:1em;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg-overlay"></div>
+<img id="background-video" src="BACKGROUND/ive-bang-bang-spoilers-concept-photo-4k-wallpaper-uhdpaper.com-406@5@m.jpg">
+
+<!-- NAV -->
+<div class="nav">
+    <div class="nav-logo">
+        <img src="LOGO/ive-logo-white.png" height="130em">
+    </div>
+
+    <div class="nav-menu">
+        <li><a href="">HOME</a></li>
+        <li><a href="">PROFILES</a></li>
+        <li><a href="">DISCOGRAPHY</a></li>
+        <li><a href="">GALLERY</a></li>
+        <li><a href="">ABOUT</a></li>
+    </div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <p>DISCOGRAPHY</p>
+</div>
+
+<!-- TEASER -->
+<div class="teaser-contents">
+    <video src="TEASER/IVE 아이브 'REBEL HEART' TEASER.mp4" height="220em" autoplay></video>
+
+    <div class="teaser-details">
+        <p class="title">IVE EMPATHY</p>
+        <p class="date">February 3, 2025 6:00 PM KST</p>
+
+        <h6>REBEL HEART</h6>
+        <h6>FLU</h6>
+        <h6>You Wanna Cry</h6>
+        <h6>Thank u</h6>
+        <h6>ATTITUDE</h6>
+        <h6>TKO</h6>
+    </div>
+</div>
+
+<!-- SIDE BY SIDE SECTION -->
+<div class="extra-section">
+
+    <!-- VIDEO -->
+    <div class="video-box">
+        <video controls>
+            <source src="MUSIC VIDEO/IVE - All MVs in order (Updated April 2026)/IVE 아이브 'REBEL HEART' MV.mp4" controls>
+        </video>
+        <div class="video-title">REBEL HEART (MV)</div>
+    </div>
+
+    <!-- MUSIC LIST -->
+    <div class="music-list">
+
+        <div class="music-box">
+            <img src="ALBUMS/ive secret.jpeg">
+            <div class="music-info">
+                <div class="music-title">Wild Bird</div>
+                <audio src="MUSIC/lucid.mp3"></audio>
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+
+        <div class="music-box">
+            <img src="ALBUMS/ive secret.jpeg">
+            <div class="music-info">
+                <div class="music-title">Dear, My Feelings</div>
+                <audio src="MUSIC/blackhole.mp3"></audio>
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+
+        <div class="music-box">
+            <img src="ALBUMS/ive secret.jpeg">
+            <div class="music-info">
+                <div class="music-title">GOTCHA (Baddest Eros)</div>
+                <audio src="MUSIC/bang.mp3"></audio>
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+
+        <div class="music-box">
+            <img src="ALBUMS/ive secret.jpeg">
+            <div class="music-info">
+                <div class="music-title">삐빅 (♡Beats)</div>
+                <audio src="MUSIC/xoxz.mp3"></audio>
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+
+        <div class="music-box">
+            <img src="ALBUMS/ive secret.jpeg">
+            <div class="music-info">
+                <div class="music-title">Midnight Kiss</div>
+                <audio src="MUSIC/attitude.mp3"></audio>
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+document.querySelectorAll(".music-box").forEach(box => {
+
+    const audio = box.querySelector("audio");
+    const btn = box.querySelector(".play-btn");
+
+    btn.addEventListener("click", () => {
+
+        document.querySelectorAll("audio").forEach(a => {
+            if(a !== audio){
+                a.pause();
+                a.currentTime = 0;
+            }
+        });
+
+        if(audio.paused){
+            audio.play();
+            btn.textContent = "⏸";
+        } else {
+            audio.pause();
+            btn.textContent = "▶";
+        }
+
+        audio.onended = () => {
+            btn.textContent = "▶";
+        };
+
+    });
+
+});
+</script>
+
+</body>
+</html>

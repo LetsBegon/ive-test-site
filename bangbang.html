@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Open+Sans:wght@300..800&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+<title>Profiles</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    list-style:none;
+}
+
+/* BACKGROUND */
+#background-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    filter: brightness(70%) blur(10px);
+    transform:scale(1.05);
+    z-index:-3;
+}
+
+/* OVERLAY */
+.bg-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+    z-index:-2;
+}
+
+/* NAV */
+.nav{
+    display:inline-flex;
+}
+
+.nav-logo{
+    margin-left:20em;
+}
+
+.nav-menu{
+    display:inline-flex;
+    margin-top:3.4em;
+}
+
+.nav-menu li a{
+    color:white;
+    padding-left:1em;
+    font-family:"Roboto", sans-serif;
+    font-weight:bold;
+    font-size:1em;
+}
+
+/* HEADER */
+.header{
+    color:white;
+    font-size:2em;
+    font-weight:bold;
+    font-family:"Open Sans", sans-serif;
+    text-align:center;
+    margin-top:20px;
+}
+
+/* TEASER */
+.teaser-contents{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:150px;
+    margin-top:5em;
+    margin-bottom:8em;
+}
+
+.teaser-contents video{
+    border-radius:20px;
+}
+
+.teaser-details{
+    text-align:center;
+}
+
+.title{
+    color:white;
+    font-family:"Montserrat", sans-serif;
+    font-weight:bold;
+    font-size:30px;
+}
+
+.date{
+    color:white;
+    font-size:15px;
+    margin-bottom:20px;
+    font-family:"Montserrat", sans-serif;
+}
+
+.teaser-details h6{
+    color:white;
+    font-size:15px;
+    font-weight:normal;
+    font-family:"Montserrat", sans-serif;
+}
+
+/* ========================= */
+/* CENTER VIDEO SECTION */
+/* ========================= */
+
+.video-center{
+    min-height:70vh; /* makes it truly center on screen */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    margin-top:2em;
+    margin-left: 14em;
+}
+
+.video-center video{
+    width:75%;
+    max-width:900px;
+    border-radius:15px;
+    display:block;
+}
+
+/* VIDEO TITLE */
+.video-title{
+    color:white;
+    margin-left: 10em;
+    font-size:1.5em;
+    margin-top:15px;
+    font-family:"Montserrat", sans-serif;
+}
+
+/* FOOTER */
+.footer{
+    display:inline-flex;
+    margin-top:5em;
+}
+
+.social-icon{        
+    margin-left:1.8em;
+}
+
+.copyright{
+    margin-left:35em;
+    margin-top:1em;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg-overlay"></div>
+<img id="background-video" src="BACKGROUND/ive-bang-bang-spoilers-concept-photo-4k-wallpaper-uhdpaper.com-406@5@m.jpg">
+
+<!-- NAV -->
+<div class="nav">
+    <div class="nav-logo">
+        <img src="LOGO/ive-logo-white.png" height="130em">
+    </div>
+
+    <div class="nav-menu">
+        <li><a href="">HOME</a></li>
+        <li><a href="">PROFILES</a></li>
+        <li><a href="">DISCOGRAPHY</a></li>
+        <li><a href="">GALLERY</a></li>
+        <li><a href="">ABOUT</a></li>
+    </div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <p>DISCOGRAPHY</p>
+</div>
+
+<!-- TEASER -->
+<div class="teaser-contents">
+    <video src="TEASER/IVE 아이브 'BANG BANG' TEASER.mp4" height="220em" autoplay></video>
+
+    <div class="teaser-details">
+        <p class="title">BANG BANG</p>
+        <p class="date">February 9, 2026 12:00 AM KST</p>
+    </div>
+</div>
+
+<!-- CENTER VIDEO ONLY -->
+<div class="video-center">
+
+    <div>
+        <video controls>
+            <source src="MUSIC VIDEO/IVE - All MVs in order (Updated April 2026)/IVE 아이브 'BANG BANG' MV.mp4">
+        </video>
+
+        <div class="video-title">BANG BANG (MV)</div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+
+    <div class="social-icon">
+        <img src="SOCIAL-ICON/sns_instagram.png" height="50em">
+        <img src="SOCIAL-ICON/sns_facebook.png" height="50em">
+        <img src="SOCIAL-ICON/sns_youtube.png" height="50em">
+        <img src="SOCIAL-ICON/sns_twitter.png" height="50em">
+    </div>
+
+    <div class="copyright">
+        <p>Copyright © Starship Entertainment (Sample Site). All rights reserved.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
